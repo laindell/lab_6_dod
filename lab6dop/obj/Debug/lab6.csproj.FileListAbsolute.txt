@@ -1,0 +1,31 @@
+C:\LNU\5 семестр\durka\депресивненько\lab6\bin\Debug\lab6.exe.config
+C:\LNU\5 семестр\durka\депресивненько\lab6\bin\Debug\lab6.exe
+C:\LNU\5 семестр\durka\депресивненько\lab6\bin\Debug\lab6.pdb
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.csproj.AssemblyReference.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.Form1.resources
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.Properties.Resources.resources
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.csproj.GenerateResource.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.csproj.CoreCompileInputs.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.exe
+C:\LNU\5 семестр\durka\депресивненько\lab6\obj\Debug\lab6.pdb
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\bin\Debug\lab6.exe.config
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\bin\Debug\lab6.exe
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\bin\Debug\lab6.pdb
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.csproj.AssemblyReference.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.Form1.resources
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.Properties.Resources.resources
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.csproj.GenerateResource.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.csproj.CoreCompileInputs.cache
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.exe
+C:\LNU\5 семестр\durka\депресивненько\lab6dop\obj\Debug\lab6.pdb
+D:\3-1\XIO\лаб_6\lab6dop\bin\Debug\lab6.exe.config
+D:\3-1\XIO\лаб_6\lab6dop\bin\Debug\lab6.exe
+D:\3-1\XIO\лаб_6\lab6dop\bin\Debug\lab6.pdb
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.csproj.AssemblyReference.cache
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.exe.config
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.Form1.resources
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.Properties.Resources.resources
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.csproj.GenerateResource.cache
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.csproj.CoreCompileInputs.cache
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.exe
+D:\3-1\XIO\лаб_6\lab6dop\obj\Debug\lab6.pdb
